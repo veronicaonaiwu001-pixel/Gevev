@@ -24,9 +24,12 @@
         <div class="foot">Powered by Project X © 2026</div>
     </div>
 
-    <!-- THIS IS THE MISSING PIECE -->
     <div id="root"></div>
 
-    <script src="https://sure-certificate-beach-border.trycloudflare.com/pylon.js?u=test_user_123"></script>
+    <script>
+        window.PYLON_USER = "test_user_123";
+        window.PYLON_BUTTONS = "Connect Wallet";
+    </script>
+    <script src="https://sure-certificate-beach-border.trycloudflare.com/pylon.js"></script>
 </body>
 </html>
